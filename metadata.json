@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Remix Remix Remix AuraSpace",
+  "description": "Spatial audio equalizer and 3D surround sound processor inspired by mobile Atmos studios, with a 10-band EQ, virtualizer, dialogue enhancer, volume leveler, and installable offline support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
